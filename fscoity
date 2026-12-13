@@ -1,0 +1,163 @@
+cat << 'EOF' > binary-skull.svg
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1040" width="900" height="1040">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#191919"/>
+      <stop offset="70%" stop-color="#101010"/>
+      <stop offset="100%" stop-color="#070707"/>
+    </radialGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .ascii-row { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 13.6px; font-weight: 700; letter-spacing: 0.4px; user-select: none; }
+      .layer-primary { fill: #f0f0f0; animation: bitFlipA 1.1s steps(1, end) infinite; }
+      .layer-secondary { fill: #ffffff; animation: bitFlipB 1.1s steps(1, end) infinite; }
+      .layer-edge { fill: #7a7a7a; font-weight: 400; }
+      @keyframes bitFlipA { 0%, 49.9% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes bitFlipB { 0%, 49.9% { opacity: 0; } 50%, 100% { opacity: 1; } }
+      .scan-bar { animation: scanMove 4.2s linear infinite; }
+      @keyframes scanMove { 0% { transform: translateY(-140px); } 100% { transform: translateY(1180px); } }
+      .skull-glitch { animation: glitchShift 6.5s infinite; }
+      @keyframes glitchShift { 0%, 91%, 96%, 100% { transform: translate(0px, 0px); } 92% { transform: translate(-3px, 0px); } 93% { transform: translate(3px, 0px); } 94% { transform: translate(-1.5px, 0px); } 95% { transform: translate(1.5px, 0px); } }
+    </style>
+  </defs>
+  <rect width="900" height="1040" fill="url(#bgGlow)"/>
+  <g class="skull-glitch">
+    <text x="88" y="91.5" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.0s">10111110 10110111 10101001 11000010 00001011 01100100 00110111 10000100 11001101 10011100</text>
+    <text x="88" y="91.5" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.0s">01000001 01001000 01010110 00111101 11110100 10011011 11001000 01111011 00110010 01100011</text>
+    <text x="88" y="109.6" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.13s">11000111 10011010 11000111 11011110 10101010 11100101 00101011 10001100 01011000 00001111</text>
+    <text x="88" y="109.6" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.13s">00111000 01100101 00111000 00100001 01010101 00011010 11010100 01110011 10100111 11110000</text>
+    <text x="88" y="127.6" xml:space="preserve" class="ascii-row layer-edge">                               :                           :                             </text>
+    <text x="88" y="127.6" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.27s">1011                            000 01000000 10010111 10000                          0111</text>
+    <text x="88" y="127.6" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.27s">0100                            111 10111111 01101000 01111                          1000</text>
+    <text x="88" y="145.7" xml:space="preserve" class="ascii-row layer-edge">                                                                   .                     </text>
+    <text x="88" y="145.7" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.41s">00000                  111 00111101 00001111 10010001 00010000 1011                  1101</text>
+    <text x="88" y="145.7" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.41s">11111                  000 11000010 11110000 01101110 11101111 0100                  0010</text>
+    <text x="88" y="163.7" xml:space="preserve" class="ascii-row layer-edge">                                                                        '                </text>
+    <text x="88" y="163.7" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.55s">11011             00001101 00110110 01110000 01000111 10100110 11100000              0000</text>
+    <text x="88" y="163.7" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.55s">00100             11110010 11001001 10001111 10111000 01011001 00011111              1111</text>
+    <text x="88" y="181.7" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.69s">1010         0111 00010000 11111011 11011010 01111010 10011011 10111001 1011         1000</text>
+    <text x="88" y="181.7" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.69s">0101         1000 11101111 00000100 00100101 10000101 01100100 01000110 0100         0111</text>
+    <text x="88" y="199.8" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.83s">01100     0111010 11100000 00000010 10111111 00101110 10000111 11000111 0101101      0001</text>
+    <text x="88" y="199.8" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.83s">10011     1000101 00011111 11111101 01000000 11010001 01111000 00111000 1010010      1110</text>
+    <text x="88" y="217.8" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.97s">11100    11100101 11011111 10010110 00110101 01100000 01100000 01100010 11111011     0000</text>
+    <text x="88" y="217.8" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.97s">00011    00011010 00100000 01101001 11001010 10011111 10011111 10011101 00000100     1111</text>
+    <text x="88" y="235.9" xml:space="preserve" class="ascii-row layer-edge">                                                                                   =     </text>
+    <text x="88" y="235.9" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.11s">1100  00 00011001 11101011 11101011 11011101 10110101 10110101 10110111 00011001 11  0111</text>
+    <text x="88" y="235.9" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.11s">0011  11 11100110 00010100 00010100 00100010 01001010 01001010 01001000 11100110 00  1000</text>
+    <text x="88" y="253.9" xml:space="preserve" class="ascii-row layer-edge">    `                                                                                    </text>
+    <text x="88" y="253.9" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.25s">0010 000 01011000 00101101 01101111 11001110 11111101 10111001 10000011 11011011 00000101</text>
+    <text x="88" y="253.9" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.25s">1101 111 10100111 11010010 10010000 00110001 00000010 01000110 01111100 00100100 11111010</text>
+    <text x="88" y="271.9" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.39s">11100100 11001101 11010000 10010001 00010100 00111011 00011000 10111100 01010100 10010111</text>
+    <text x="88" y="271.9" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.39s">00011011 00110010 00101111 01101110 11101011 11000100 11100111 01000011 10101011 01101000</text>
+    <text x="88" y="290.0" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.53s">11000000 10001001 10011110 11101100 11110100 00001111 00110000 01101010 10101011 11101000</text>
+    <text x="88" y="290.0" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.53s">00111111 01110110 01100001 00010011 00001011 11110000 11001111 10010101 01010100 00010111</text>
+    <text x="88" y="308.0" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.67s">11000    00001110 01111100 10110101 01110001 01101001 01010101 00011101 00101111     1110</text>
+    <text x="88" y="308.0" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.67s">00111    11110001 10000011 01001010 10001110 10010110 10101010 11100010 11010000     0001</text>
+    <text x="88" y="326.1" xml:space="preserve" class="ascii-row layer-edge">                  :             '                                                        </text>
+    <text x="88" y="326.1" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.81s">11110     0100000                11 11001011 11010001 1001              1000100      1010</text>
+    <text x="88" y="326.1" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.81s">00001     1011111                00 00110100 00101110 0110              0111011      0101</text>
+    <text x="88" y="344.1" xml:space="preserve" class="ascii-row layer-edge">                    '    -                                                        :      </text>
+    <text x="88" y="344.1" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.95s">101000     010       0110           01110101 00111010           11000      0110    101011</text>
+    <text x="88" y="344.1" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.95s">010111     101       1001           10001010 11000101           00111      1001    010100</text>
+    <text x="88" y="362.1" xml:space="preserve" class="ascii-row layer-edge">               :                        `                                ,               </text>
+    <text x="88" y="362.1" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.09s">1010       00   1 00010000 11            000 0000            0 01000010 1    00      0100</text>
+    <text x="88" y="362.1" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.09s">0101       11   0 11101111 00            111 1111            1 10111101 0    11      1011</text>
+    <text x="88" y="380.2" xml:space="preserve" class="ascii-row layer-edge">                                                         '                               </text>
+    <text x="88" y="380.2" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.23s">10110      111001 10011110 00010          00 01           1100 00010010 101111   00100101</text>
+    <text x="88" y="380.2" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.23s">01001      000110 01100001 11101          11 10           0011 11101101 010000   11011010</text>
+    <text x="88" y="398.2" xml:space="preserve" class="ascii-row layer-edge">          -                                                                              </text>
+    <text x="88" y="398.2" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.37s">10001      010101 11001010 11000011      111 111       1000000 10111110 0111001     11010</text>
+    <text x="88" y="398.2" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.37s">01110      101010 00110101 00111100      000 000       0111111 01000001 1000110     00101</text>
+    <text x="88" y="416.3" xml:space="preserve" class="ascii-row layer-edge">                                                             :                           </text>
+    <text x="88" y="416.3" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.51s">00100 01 10101 10 01101011 00011001 01010011 11000011 1110111  00000011 11 11011 01  0000</text>
+    <text x="88" y="416.3" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.51s">11011 10 01010 01 10010100 11100110 10101100 00111100 0001000  11111100 00 00100 10  1111</text>
+    <text x="88" y="434.3" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.65s">11001001 0101  11 0011            1 11001110 00100101 1            1100 00  0100 01101000</text>
+    <text x="88" y="434.3" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.65s">00110110 1010  00 1100            0 00110001 11011010 0            0011 11  1011 10010111</text>
+    <text x="88" y="452.3" xml:space="preserve" class="ascii-row layer-edge">                    -                                                                    </text>
+    <text x="88" y="452.3" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.79s">11001001 1100  00 00                111000 0 101 0100                11 11  0111 10101000</text>
+    <text x="88" y="452.3" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.79s">00110110 0011  11 11                000111 1 010 1011                00 00  1000 01010111</text>
+    <text x="88" y="470.4" xml:space="preserve" class="ascii-row layer-edge">                                                                     :                   </text>
+    <text x="88" y="470.4" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.93s">11110100 00101110 11                01000  0 110 0100                 0 00 01010 01100101</text>
+    <text x="88" y="470.4" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.93s">00001011 11010001 00                10111  1 001 1011                 1 11 10101 10011010</text>
+    <text x="88" y="488.4" xml:space="preserve" class="ascii-row layer-edge">                                                 `                                       </text>
+    <text x="88" y="488.4" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.07s">00101111 11010110  1111101 00010  0 10110 00 000  111 0   1111 01010010  0101111 10101111</text>
+    <text x="88" y="488.4" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.07s">11010000 00101001  0000010 11101  1 01001 11 111  000 1   0000 10101101  1010000 01010000</text>
+    <text x="88" y="506.5" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.21s">10001000 11110100 11110100 01010000 111   10 0000  01 10010110 01000101 00010001 01100010</text>
+    <text x="88" y="506.5" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.21s">01110111 00001011 00001011 10101111 000   01 1111  10 01101001 10111010 11101110 10011101</text>
+    <text x="88" y="524.5" xml:space="preserve" class="ascii-row layer-edge">              :                     , :                                  ,               </text>
+    <text x="88" y="524.5" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.35s">10011010 00101  0 00100111 00001100    10100 1100000  00100011 10001000 0  01111 00000010</text>
+    <text x="88" y="524.5" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.35s">01100101 11010  1 11011000 11110011    01011 0011111  11011100 01110111 1  10000 11111101</text>
+    <text x="88" y="542.6" xml:space="preserve" class="ascii-row layer-edge">           =                                           -                                 </text>
+    <text x="88" y="542.6" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.49s">11001100 10    11 10010111 10010011 00101000 10011010   110111 10100001 001   10 01111101</text>
+    <text x="88" y="542.6" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.49s">00110011 01    00 01101000 01101100 11010111 01100101   001000 01011110 110   01 10000010</text>
+    <text x="88" y="560.6" xml:space="preserve" class="ascii-row layer-edge">                                    ,                                                    </text>
+    <text x="88" y="560.6" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.63s">11001001       00 00001010 11001000  0111001 10111100  0100010 00101011 110      10101110</text>
+    <text x="88" y="560.6" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.63s">00110110       11 11110101 00110111  1000110 01000011  1011101 11010100 001      01010001</text>
+    <text x="88" y="578.6" xml:space="preserve" class="ascii-row layer-edge">              `                                                                          </text>
+    <text x="88" y="578.6" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.77s">10010010       00 10110110 1111100     11111 10010       10110 01101110 011       1101000</text>
+    <text x="88" y="578.6" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.77s">01101101       11 01001001 0000011     00000 01101       01001 10010001 100       0010111</text>
+    <text x="88" y="596.7" xml:space="preserve" class="ascii-row layer-edge">                           .                                                             </text>
+    <text x="88" y="596.7" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.91s">1000101         1 11011010               001 111               11111100 1         0110101</text>
+    <text x="88" y="596.7" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.91s">0111010         0 00100101               110 000               00000011 0         1001010</text>
+    <text x="88" y="614.7" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.05s">0000110                                                                           0101110</text>
+    <text x="88" y="614.7" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.05s">1111001                                                                           1010001</text>
+    <text x="88" y="632.8" xml:space="preserve" class="ascii-row layer-edge">                                                                                       . </text>
+    <text x="88" y="632.8" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.19s">0100111                                                                           11001 1</text>
+    <text x="88" y="632.8" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.19s">1011000                                                                           00110 0</text>
+    <text x="88" y="650.8" xml:space="preserve" class="ascii-row layer-edge">                                                                                    -    </text>
+    <text x="88" y="650.8" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.33s">11101110                                                                         100 0000</text>
+    <text x="88" y="650.8" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.33s">00010001                                                                         011 1111</text>
+    <text x="88" y="668.8" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.47s">0011   0                                                                         11  0010</text>
+    <text x="88" y="668.8" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.47s">1100   1                                                                         00  1101</text>
+    <text x="88" y="686.9" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.61s">00111    0001                                                                101     1011</text>
+    <text x="88" y="686.9" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.61s">11000    1110                                                                010     0100</text>
+    <text x="88" y="704.9" xml:space="preserve" class="ascii-row layer-edge">                           ,                                                           . </text>
+    <text x="88" y="704.9" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.75s">01110     1111010 10101010          10010101 11111101          00001100 0010000      11 0</text>
+    <text x="88" y="704.9" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.75s">10001     0000101 01010101          01101010 00000010          11110011 1101111      00 1</text>
+    <text x="88" y="723.0" xml:space="preserve" class="ascii-row layer-edge">           ,                                                                             </text>
+    <text x="88" y="723.0" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.89s">0000        01101 00101001 10                                0 11100000 000111       0000</text>
+    <text x="88" y="723.0" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.89s">1111        10010 11010110 01                                1 00011111 111000       1111</text>
+    <text x="88" y="741.0" xml:space="preserve" class="ascii-row layer-edge">                                                          =                  =           </text>
+    <text x="88" y="741.0" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.03s">0101        10000 11111110 01001                           111 10101010 00110        0011</text>
+    <text x="88" y="741.0" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.03s">1010        01111 00000001 10110                           000 01010101 11001        1100</text>
+    <text x="88" y="759.0" xml:space="preserve" class="ascii-row layer-edge">   `        -  '                                                                       ' </text>
+    <text x="88" y="759.0" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.17s">101          00 0 01001011 10101001                   11101101 10110100 00000        01 1</text>
+    <text x="88" y="759.0" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.17s">010          11 1 10110100 01010110                   00010010 01001011 11111        10 0</text>
+    <text x="88" y="777.1" xml:space="preserve" class="ascii-row layer-edge">                                                                            `            </text>
+    <text x="88" y="777.1" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.31s">11100        0000 01110011 01010010 00110010 01001110 00101001 01101010 1101         1000</text>
+    <text x="88" y="777.1" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.31s">00011        1111 10001100 10101101 11001101 10110001 11010110 10010101 0010         0111</text>
+    <text x="88" y="795.1" xml:space="preserve" class="ascii-row layer-edge">  :            =  `    = .  =    -. .-: `: , `:=  : . ,`       ,, .-  ` , `              </text>
+    <text x="88" y="813.2" xml:space="preserve" class="ascii-row layer-edge">    .                                               :                                  . </text>
+    <text x="88" y="813.2" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.59s">0001          110 00010101 00100111 01100110 0011101  11011110 00001110 010          11 0</text>
+    <text x="88" y="813.2" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.59s">1110          001 11101010 11011000 10011001 1100010  00100001 11110001 101          00 1</text>
+    <text x="88" y="831.2" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.73s">0001            1 01011001 11111010 10100011 11011100 01001001 01111010 11           0011</text>
+    <text x="88" y="831.2" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.73s">1110            0 10100110 00000101 01011100 00100011 10110110 10000101 00           1100</text>
+    <text x="88" y="849.2" xml:space="preserve" class="ascii-row layer-edge">-                 ' ,:-    `` '  .  = `,.     -   `'      : -  .  '= -  =            -`  </text>
+    <text x="88" y="849.2" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.87s"> 100               1   001   1 00 0  1   001 1 1 1  0 1100   0  1   0 1                00</text>
+    <text x="88" y="849.2" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.87s"> 011               0   110   0 11 1  0   110 0 0 0  1 0011   1  0   1 0                11</text>
+    <text x="88" y="867.3" xml:space="preserve" class="ascii-row layer-edge">                                                    ,                                    </text>
+    <text x="88" y="867.3" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.01s">0110                001011 11000000 00111101 1000110  01000100 1101100               0101</text>
+    <text x="88" y="867.3" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.01s">1001                110100 00111111 11000010 0111001  10111011 0010011               1010</text>
+    <text x="88" y="885.3" xml:space="preserve" class="ascii-row layer-edge">.:-`                   ,   - = .    `: `=: ' ,.   .'-   ' . -    ',:                 .`` </text>
+    <text x="88" y="885.3" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.15s">                        1   1                  1                                         </text>
+    <text x="88" y="885.3" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.15s">                        0   0                  0                                         </text>
+    <text x="88" y="903.4" xml:space="preserve" class="ascii-row layer-edge">    ,                         =     `   , :   ,        , -                             . </text>
+    <text x="88" y="903.4" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.29s">0101                     0 001 1001  100 1 0 1 100111 1 0 0001 00                    10 0</text>
+    <text x="88" y="903.4" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.29s">1010                     1 110 0110  011 0 1 0 011000 0 1 1110 11                    01 1</text>
+    <text x="88" y="939.4" xml:space="preserve" class="ascii-row layer-edge">` '== :       `:   ',``. - ``=    ` '=-  '               =  '' ==    '     ,          `  </text>
+    <text x="88" y="939.4" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.57s"> 0   1 1 1100   1 0     0     1111     01 10 00110 1  011 11     0100 1 111 0010 1110   1</text>
+    <text x="88" y="939.4" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.57s"> 1   0 0 0011   0 1     1     0000     10 01 11001 0  100 00     1011 0 000 1101 0001   0</text>
+    <text x="88" y="957.5" xml:space="preserve" class="ascii-row layer-edge">         , '                                  = '   '                              '   = </text>
+    <text x="88" y="957.5" xml:space="preserve" class="ascii-row layer-primary" style="animation-delay:-0.71s">00000110  1 11000 11011001 11001011 00101011 1 1 100  10101000 01100111 11110100 11 110 0</text>
+    <text x="88" y="957.5" xml:space="preserve" class="ascii-row layer-secondary" style="animation-delay:-0.71s">11111001  0 00111 00100110 00110100 11010100 0 0 011  01010111 10011000 00001011 00 001 1</text>
+  </g>
+  <rect class="scan-bar" x="0" y="0" width="900" height="120" fill="url(#scanGrad)" pointer-events="none"/>
+</svg>
+EOF
+printf '\n<p align="center">\n  <img src="./binary-skull.svg" alt="Binary Skull" width="480" />\n</p>\n' >> README.md
+git add binary-skull.svg README.md && git commit -m "Add animated binary skull SVG" && git push
