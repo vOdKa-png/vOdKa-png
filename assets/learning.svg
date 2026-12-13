@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 270" width="900" height="270">
+<style>
+.mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.shine{animation:shine 3s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(0)}60%,100%{transform:translateX(560px)}}
+
+</style>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1a1a1a" stroke-width="1"/></pattern><clipPath id="frame"><rect width="900" height="270" rx="16"/></clipPath><clipPath id="bar0"><rect x="330" y="80" width="176.0" height="14" rx="7"/></clipPath><clipPath id="bar1"><rect x="330" y="126" width="242.0" height="14" rx="7"/></clipPath><clipPath id="bar2"><rect x="330" y="172" width="132.0" height="14" rx="7"/></clipPath><clipPath id="bar3"><rect x="330" y="218" width="198.0" height="14" rx="7"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="900" height="270" fill="#0a0a0a"/>
+<rect width="900" height="270" fill="url(#grid)"/>
+<text x="40" y="44" class="mono" font-size="16" fill="#8a8a8a">// currently learning<tspan class="blink" fill="#dcdcdc">_</tspan></text>
+<text x="40" y="92" class="mono" font-size="17" fill="#f2f2f2"><tspan fill="#dcdcdc">▸ </tspan>CCNA 200-301</text>
+<rect x="330" y="80" width="440" height="14" rx="7" fill="#141414" stroke="#2e2e2e"/>
+<rect x="330" y="80" width="0" height="14" rx="7" fill="#dcdcdc"><animate attributeName="width" from="0" to="176.0" begin="0.3s" dur="1.4s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<g clip-path="url(#bar0)"><rect class="shine" x="250" y="80" width="60" height="14" fill="#fff" fill-opacity=".35" style="animation-delay:0.0s"/></g>
+<text x="860" y="92" text-anchor="end" class="mono" font-size="16" fill="#dcdcdc" opacity="0">40%<animate attributeName="opacity" from="0" to="1" begin="1.5s" dur=".3s" fill="freeze"/></text>
+<text x="40" y="138" class="mono" font-size="17" fill="#f2f2f2"><tspan fill="#b0b0b0">▸ </tspan>Linux · Bash</text>
+<rect x="330" y="126" width="440" height="14" rx="7" fill="#141414" stroke="#2e2e2e"/>
+<rect x="330" y="126" width="0" height="14" rx="7" fill="#b0b0b0"><animate attributeName="width" from="0" to="242.0" begin="0.6499999999999999s" dur="1.4s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<g clip-path="url(#bar1)"><rect class="shine" x="250" y="126" width="60" height="14" fill="#fff" fill-opacity=".35" style="animation-delay:0.5s"/></g>
+<text x="860" y="138" text-anchor="end" class="mono" font-size="16" fill="#b0b0b0" opacity="0">55%<animate attributeName="opacity" from="0" to="1" begin="1.8499999999999999s" dur=".3s" fill="freeze"/></text>
+<text x="40" y="184" class="mono" font-size="17" fill="#f2f2f2"><tspan fill="#707070">▸ </tspan>Pentest · Kali Lab</text>
+<rect x="330" y="172" width="440" height="14" rx="7" fill="#141414" stroke="#2e2e2e"/>
+<rect x="330" y="172" width="0" height="14" rx="7" fill="#707070"><animate attributeName="width" from="0" to="132.0" begin="1.0s" dur="1.4s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<g clip-path="url(#bar2)"><rect class="shine" x="250" y="172" width="60" height="14" fill="#fff" fill-opacity=".35" style="animation-delay:1.0s"/></g>
+<text x="860" y="184" text-anchor="end" class="mono" font-size="16" fill="#707070" opacity="0">30%<animate attributeName="opacity" from="0" to="1" begin="2.2s" dur=".3s" fill="freeze"/></text>
+<text x="40" y="230" class="mono" font-size="17" fill="#f2f2f2"><tspan fill="#dcdcdc">▸ </tspan>Python</text>
+<rect x="330" y="218" width="440" height="14" rx="7" fill="#141414" stroke="#2e2e2e"/>
+<rect x="330" y="218" width="0" height="14" rx="7" fill="#dcdcdc"><animate attributeName="width" from="0" to="198.0" begin="1.3499999999999999s" dur="1.4s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<g clip-path="url(#bar3)"><rect class="shine" x="250" y="218" width="60" height="14" fill="#fff" fill-opacity=".35" style="animation-delay:1.5s"/></g>
+<text x="860" y="230" text-anchor="end" class="mono" font-size="16" fill="#dcdcdc" opacity="0">45%<animate attributeName="opacity" from="0" to="1" begin="2.55s" dur=".3s" fill="freeze"/></text>
+<rect width="900" height="270" rx="16" fill="none" stroke="#2e2e2e" stroke-width="2"/>
+</g>
+</svg>
