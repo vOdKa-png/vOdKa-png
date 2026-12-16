@@ -43,9 +43,9 @@
 
 | Repo | What it is | Status |
 |---|---|---|
-| `ccna-labs` | Packet Tracer labs & notes for CCNA 200-301 | 🟡 planned |
-| `homelab` | My VirtualBox Kali + Windows lab setup and write-ups | 🟡 planned |
-| `subnet-calc` | Small Python subnet calculator | 🟡 planned |
+| [`ccna-labs`](https://github.com/vOdKa-png/ccna-labs) | Packet Tracer labs & notes for CCNA 200-301 | 🟡 in progress |
+| [`homelab`](https://github.com/vOdKa-png/homelab) | My VirtualBox Kali + Windows lab setup and write-ups | 🟡 in progress |
+| [`subnet-calc`](https://github.com/vOdKa-png/subnet-calc) | Python subnet & VLSM calculator | ✅ ready |
 
 <img src="assets/divider.svg" width="100%">
 
